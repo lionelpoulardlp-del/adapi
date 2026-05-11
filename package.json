@@ -1,5 +1,5 @@
 {
-  "name": "adapi-lionelpoulardlp-del",
+  "name": "adapi",
   "version": "1.0.0",
   "description": "API REST du projet adatabase",
   "type": "module",
